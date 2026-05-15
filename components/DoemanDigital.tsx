@@ -22,7 +22,7 @@ const marketingServices = [
 
 const stats = [
   { num: '50+',  label: 'Clients Served'      },
-  { num: '100+', label: 'Projects Delivered'  },
+  { num: '50+', label: 'Projects Delivered'  },
   { num: '3×',   label: 'Avg. Traffic Growth' },
   { num: '94%',  label: 'Client Retention'    },
 ]
